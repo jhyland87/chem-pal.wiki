@@ -34,7 +34,7 @@ FACTORY["SupplierFactory"]
 S1["Supplier 1"]
 S2["Supplier 2"]
 S3["Supplier ..."]
-SN["Supplier 17"]
+SN["Supplier 21"]
 FACTORY --> S1 & S2 & S3 & SN
 end
 
@@ -78,7 +78,7 @@ Rather than waiting for all suppliers to finish, `SupplierFactory` uses an `Asyn
 
 ### Supplier Abstraction
 
-All suppliers extend `SupplierBase`, which defines the lifecycle: `setup()` → `queryProducts()` → `fuzzyFilter()` → `initProductBuilders()` → `getProductData()` → `yield product`. Platform-specific base classes (`SupplierBaseWix`, `SupplierBaseSearchanise`, `SupplierBaseShopify`, `SupplierBaseWoocommerce`) handle common patterns for those e-commerce platforms.
+All suppliers extend `SupplierBase`, which defines the lifecycle: `setup()` → `queryProducts()` → `fuzzyFilter()` → `initProductBuilders()` → `getProductData()` → `yield product`. Platform-specific base classes (`SupplierBaseWix`, `SupplierBaseSearchanise`, `SupplierBaseShopify`, `SupplierBaseWoocommerce`, `SupplierBaseMagento2`, `SupplierBaseAmazon`) handle common patterns for those e-commerce platforms.
 
 ### Tiered Storage
 
