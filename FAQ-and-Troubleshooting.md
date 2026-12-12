@@ -66,7 +66,9 @@ may also suggest a term — click the suggestion to try it. See
 A few possibilities:
 
 *   The supplier that carries it might be **disabled** — check **Settings → Supplier
-    Status** and the **Search Suppliers** filter.
+    Status** and the **Search Suppliers** filter. ChemPal switches a supplier off by
+    itself after three failed searches in a row; such a supplier is listed there with
+    the reason, and you can switch it back on.
 *   You might have **"Only suppliers that ship to my location"** on, hiding vendors
     that don't ship to you.
 *   You may have **ignored** it before — check **Settings → Excluded Products**.
